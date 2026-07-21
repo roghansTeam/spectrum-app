@@ -19,7 +19,7 @@ logger = logging.getLogger("tg_bot")
 
 
 PUBLIC_URL = os.environ.get("PUBLIC_URL", "https://spectrum-app.fly.dev")
-ADMIN_ID = int(os.environ.get("TG_ADMIN_ID", "390121493"))
+ADMIN_ID = int(os.environ.get("TG_ADMIN_ID") or 0)
 
 
 DATA = pathlib.Path(os.environ.get("DATA_PATH", pathlib.Path(__file__).resolve().parent.parent / "data"))

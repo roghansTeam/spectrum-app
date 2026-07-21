@@ -238,7 +238,7 @@ Educational content & data files: CC BY-NC-SA 4.0 (планируется)
 
 ## Owners
 
-- Product: [@skol4356](https://t.me/skol4356) ()
+- Product: [@skol4356](https://t.me/skol4356)
 - Engineering: Claude · @skol4356
 
 ## Связь и contributions

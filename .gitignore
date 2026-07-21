@@ -10,3 +10,7 @@ data/*.db
 node_modules/
 .idea/
 .vscode/
+# Обращения пользователей: contact/ip/user_agent. Тема проекта
+# чувствительная — в публичный репозиторий это ехать не должно.
+data/bug_reports.jsonl
+data/suggestions.jsonl
